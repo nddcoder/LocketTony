@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /php-backend/
+Disallow: /api/
+
+Sitemap: https://locketonion.shop/sitemap.xml
+
+Host: https://locketonion.shop
